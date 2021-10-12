@@ -1,4 +1,3 @@
-# Projektidee:
 
 ## Saisonal Kochen leicht gemacht!
 
