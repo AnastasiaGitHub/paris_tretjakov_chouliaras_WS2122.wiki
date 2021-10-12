@@ -2,4 +2,4 @@ Board:
 https://miro.com/app/board/o9J_lrKJvKg=/
 
 Domänenmodell:
-![](https://th-koeln.sciebo.de/s/g4jGJ5NEaoHoQE7/download)
+![](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/bilder/Domaenenmodell.jpg)
