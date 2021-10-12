@@ -7,5 +7,5 @@ Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld a
 Board:
 https://miro.com/app/board/o9J_lrKJvKg=/
 
-Domänenmodell:
+## Domänenmodell:
 ![](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/bilder/Domaenenmodell.jpg)
