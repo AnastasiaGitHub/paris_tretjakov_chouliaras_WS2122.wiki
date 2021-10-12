@@ -1,1 +1,6 @@
-Welcome to the paris_tretjakov_chouliaras_WS2122 wiki!
+Hier eine Beschreibung/Tabelle hinterlegen wer wie viel an welcher Frage gearbeitet hat.
+
+|   |Julia |Anastasia  |Georg   |
+|---|---|---|---|
+|Domänenmodell  | 1/3  | 1/3  | 1/3  |
+|  |   |   |   
