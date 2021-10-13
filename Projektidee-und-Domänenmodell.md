@@ -12,3 +12,6 @@ Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld a
 ## Links
 Board:
 https://miro.com/app/board/o9J_lrKJvKg=/
+
+Quellen:
+https://www.regional-saisonal.de/saisonale-rezepte/oktober
