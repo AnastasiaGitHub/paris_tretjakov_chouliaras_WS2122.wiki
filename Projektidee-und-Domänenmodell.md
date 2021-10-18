@@ -7,7 +7,7 @@ Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld a
 
 
 ## Domänenmodell
-![](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/bilder/Domaenenmodell.jpg)
+![](https://th-koeln.sciebo.de/s/zuAiL9RfB2zQSly/download)
 
 ## Links
 Board:
