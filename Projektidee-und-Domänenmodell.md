@@ -12,8 +12,10 @@ Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld a
 ## Links
 Board:
 https://miro.com/app/board/o9J_lrKJvKg=/
+
 Google Sheet Excel:
 https://docs.google.com/spreadsheets/d/15kDKWJaISCf4Ylz5Hb-dIrzW8ivHuUVc77v_wGD-8QY/edit#gid=0
+
 Google Sheet Word:
 https://docs.google.com/document/d/1d31iH9jAxlwYKMyNAmj7n5rEl2wBPDrHetulbZnp-pA/edit?usp=sharing
 
