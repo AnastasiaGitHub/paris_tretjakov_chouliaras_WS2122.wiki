@@ -1,8 +1,34 @@
 Hier werden alle unsere Artefakte abgelegt. 
 An den relevanten Stellen wird auch diese Seite verlinkt.
 
+
+# Saisonal Kochen leicht gemacht!
+## Szenario
+Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld ausgeben zu müssen. Deswegen beschließt sie nun auf saisonale, sowie regionale Ernährung um zu steigen. Leider gestaltet sich ihre Recherche als sehr langwierig, da sie zunächst den Saisonkalender studieren muss um die jeweiligen, passenden Rezepte auszusuchen. Wichtig ist ihr dabei, dass sie die Portionsgröße einstellen kann und dass ihre Nussallergie berücksichtigt wird. Da sie studiert, möchte sie keinen großen Aufwand betreiben, um mehr Zeit fürs Lernen und Freizeit zu haben. 
+
+
 Domänenmodell:
 ![Domänenmodell](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/main/Artefakte/DomaenenmodellV1.1.jpg)
 
 Schnittstellenmodellierung:
 [Schnittstellenmodellierung](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/main/Artefakte/Rest%20-%20Schnittstellenmodell.pdf)
+
+
+## Links
+Board:
+https://miro.com/app/board/o9J_lrKJvKg=/
+
+Google Sheet Excel:
+https://docs.google.com/spreadsheets/d/15kDKWJaISCf4Ylz5Hb-dIrzW8ivHuUVc77v_wGD-8QY/edit#gid=0
+
+Google Sheet Word:
+https://docs.google.com/document/d/1d31iH9jAxlwYKMyNAmj7n5rEl2wBPDrHetulbZnp-pA/edit?usp=sharing
+
+Quellen:
+https://www.regional-saisonal.de/saisonale-rezepte/oktober
+
+API Doku:
+https://spoonacular.com/food-api/docs
+
+API Überblick
+https://www.programmableweb.com/api/food-rest-api-v10
