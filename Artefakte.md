@@ -28,7 +28,7 @@ Quellen:
 https://www.regional-saisonal.de/saisonale-rezepte/oktober
 
 API Doku:
-https://spoonacular.com/food-api/docs
+https://spoonacular.com/food-api/docs , http://userinfo.io/
 
 API Überblick
 https://www.programmableweb.com/api/food-rest-api-v10
