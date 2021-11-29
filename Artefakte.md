@@ -11,7 +11,7 @@ Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld a
 ![Domänenmodell](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/main/Artefakte/DomaenenmodellV1.1.jpg)
 
 ## Schnittstellenmodellierung
-[Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.jpg)
+![Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.jpg)
 
 
 
