@@ -15,7 +15,7 @@ Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld a
 
 
 ## Begründung des ausgesuchten (externen) Services
-Wir haben uns in unserer Gruppe für die Spoonacular API entschieden. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Eine andere kostenlose Variante war die Recipe Puppy API, welche jedoch von uns auf Grund von schlechter Dokumentation verworfen wurde. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährungswerte abzurufen. Die anderen Alternativen wie Edamam API und Recipal API beschrenken sich nur auf die Rezeptsuche anhand von Zutaten und sind noch mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
+Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährungswerte abzurufen. Eine andere kostenlose Variante war die Recipe Puppy API, welche jedoch auf Grund von schlechter Dokumentation verworfen wurde. Die anderen Alternativen wie Edamam API und Recipal API beschränken sich nur auf die Rezeptsuche anhand von Zutaten und sind noch mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
 
 
 ## Links
