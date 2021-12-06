@@ -6,4 +6,5 @@ Hier eine Beschreibung/Tabelle hinterlegen wer wie viel an welcher Frage gearbei
 |Projektszenario  | 1/2  | 1/2  | -  |
 |Auswahl der Services/API's  |1/3 |1/3  |1/3 | 
 |Schnittstellenmodellierung | 1/3  | 1/3  | 1/3  | 
-|Proof of Concept | 1/3  | 1/3  | 1/3  | ---> To Do
+JSON Schema | 1/3  | 1/3  | 1/3  | 
+|Proof of Concept | -  | - | 1/3  | 
