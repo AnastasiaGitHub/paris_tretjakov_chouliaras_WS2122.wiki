@@ -21,9 +21,85 @@ Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, 
 
 ##Proof-of-Concept (PoC)
 
+Was wird getestet? - Es wird getestet, ob die Rückmeldung der ausgesuchten API-Schnittstelle genutzt und verarbeitet werden kann.
+ 
+Wie wird getestet? - Über Parameter, wie Monat und Essgewohnheit wird eine Anfrage an die ausgesuchte API übermittelt. 
+ 
+Mit einer NodeJS Datei wird die API Schnittstelle aufgerufen und mit den für uns relevanten Parametern Monat (month) und Essgewohnheit (diet) eine weitere Anfrage generiert. 
+ 
+Exit Kriterien - Es werden Rezepte, die den angegebenen Essgewohnheiten entsprechen, angezeigt.
+ 
+Fail Kriterien - Die Rezeptvorschläge kommen nicht in der Applikation an oder es gibt keine Treffer für die Anfrage.
+ 
+Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, sodass der User dennoch Vorschläge erhält.
+
+
 
 ## JSON Schema User
-![](Artefakte/userSchema.json)
+{
+    "$schema": "http://json-schema.org/draft-07/schema",
+    "$id": "http://example.com/example.json",
+    "type": "object",
+    "title": "User schema",
+    "description": "The User schema defines the Users data.",
+    "default": {},
+    "examples": [            
+        "vorname": "vorname",
+        "nachname":"nachname",
+        "diets": ["vegan", "ketogenic"],
+        "country": "Germany"
+    ],
+
+    "required": [
+        "vorname",
+        "nachname",
+        "diet"
+    ],
+
+    "properties": {
+        "vorname": {
+            "$id": "#/properties/vorname",
+            "type": "string",
+            "title": "First name User",
+            "description": "String of First Name",
+            "default": 0,
+            "examples": [
+                "Max"
+            ]
+        },
+        "nachname": {
+            "$id": "#/properties/vorname",
+            "type": "string",
+            "title": "last name User",
+            "description": "String of Last Name",
+            "default": 0,
+            "examples": [
+                "Mustermann"
+            ]
+        },
+        "diets": {
+            "$id": "#/properties/diets",
+            "type": "array",
+            "title": "The diets schema",
+            "description": "A List containing all diets that the User requires",
+            "default": [],
+            "examples": [
+                "vegan","gluten free"
+            ]
+        },
+        "country": {
+            "$id": "#/properties/diets",
+            "type": "String",
+            "title": "Country of User",
+            "description": "String of Country Name",
+            "default": "Germany",
+            "examples": [ "Spain"
+           		]
+        } 
+    }      
+           
+}
+
 
 ## Links
 Board:
