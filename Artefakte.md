@@ -37,7 +37,6 @@ Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, s
 
 ## JSON Schema User
 
-"test"
 
 {
     "$schema": "http://json-schema.org/draft-07/schema",
