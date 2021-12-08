@@ -33,6 +33,8 @@ Fail Kriterien - Die Rezeptvorschläge kommen nicht in der Applikation an oder e
  
 Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, sodass der User dennoch Vorschläge erhält.
 
+Der Code für den PoC ist [hier](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/tree/main/PoC_Code) im Code Ordner zu finden.
+
 
 
 ## JSON Schema User
