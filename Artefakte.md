@@ -39,6 +39,7 @@ Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, s
 
 {
     "$schema": "http://json-schema.org/draft-07/schema",
+
     "$id": "http://example.com/example.json",
     "type": "object",
     "title": "User schema",
