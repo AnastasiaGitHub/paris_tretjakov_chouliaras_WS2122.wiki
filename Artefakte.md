@@ -37,12 +37,6 @@ Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, s
 
 ## JSON Schema User
 
-    "required": [
-        "vorname",
-        "nachname",
-        "diet"
-    ],
-
 {
     "$schema": "http://json-schema.org/draft-07/schema",
     "$id": "http://example.com/example.json",
@@ -50,6 +44,7 @@ Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, s
     "title": "User schema",
     "description": "The User schema defines the Users data.",
     "default": {},
+
     "examples": [            
         "vorname": "vorname",
         "nachname":"nachname",
