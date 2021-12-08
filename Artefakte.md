@@ -45,7 +45,6 @@ Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, s
     "title": "User schema",
     "description": "The User schema defines the Users data.",
     "default": {},
-
     "examples": [            
         "vorname": "vorname",
         "nachname":"nachname",
