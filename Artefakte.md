@@ -57,7 +57,7 @@ Der Code für den PoC ist [hier](https://github.com/AnastasiaGitHub/paris_tretja
     "required": [
         "vorname",
         "nachname",
-        "diet"
+        "diets"
     ],
 
     "properties": {
