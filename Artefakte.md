@@ -13,6 +13,12 @@ Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld a
 ## Schnittstellenmodellierung
 ![Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.jpg)
 
+## Anwendungslogik
+
+Die Anwendung soll es dem Benutzer ermöglichen mit nur einer Suchanfrage saisonale und regionale Rezepte zu finden, die zu seinen Essgewohnheiten passen. Zunächst bestimmt die Anwendung mithilfe des aktuellen Datums, sowie des Standorts, die Lebensmittel, die in der Region Saison haben. 
+Anschließend werden Rezepte über eine Schnittstelle herausgesucht, die sowohl der aktuellen Saison entsprechen, als auch den Essgewohnheiten die der Nutzer abgegeben hat. 
+Bei Rezepten ohne Nährwertangaben werden diese anhand der Nährwerte der einzelnen Zutaten ermittelt und vervollständigt.
+Die Mengenangaben der jeweiligen Zutaten werden anhand der angegebenen Personenanzahl des Users angepasst. Die gefundenen Rezepte werden mit den vorhandenen Details und berechneten Eigenschaften dem User ausgegeben.
 
 
 
