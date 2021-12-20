@@ -7,7 +7,7 @@ An den relevanten Stellen wird auch diese Seite verlinkt.
 Sophie möchte ihren Beitrag zur Nachhaltigkeit leisten, jedoch ohne viel Geld ausgeben zu müssen. Deswegen beschließt sie nun auf saisonale, sowie regionale Ernährung um zu steigen. Leider gestaltet sich ihre Recherche als sehr langwierig, da sie zunächst den Saisonkalender studieren muss, um die jeweiligen, passenden Rezepte auszusuchen. Wichtig ist ihr dabei, dass sie die Portionsgröße einstellen kann und dass ihre Nussallergie berücksichtigt wird. Da sie studiert, möchte sie keinen großen Aufwand betreiben, um mehr Zeit fürs Lernen und Freizeit zu haben. 
 
 ## Projektidee
-Ziel des Projekts ist es, eine Anwendung zu konzipieren, die die Rezeptsuche angepasst auf Saison, Region sowie individuellen Essgewohnheiten vereinfacht. Die Saison als auch die Region ermittelt die Anwendung eigenhändig. Der Benutzer bestimmt seine Essgewohnheiten anhand angebotener Filtermöglichkeiten und kann zudem die Portionenanzahl anpassen. Dem Benutzer werden daraufhin an die zuvor ermittelten Parameter abgeglichene Rezepte, ergänzt durch auf die Menge errechnete Mengenangaben und Nährwertangaben, bereitgestellt.
+Ziel des Projekts ist es, eine Anwendung zu konzipieren, die die Rezeptsuche angepasst auf Saison, Region sowie individuellen Essgewohnheiten vereinfacht. Die Saison als auch die Region ermittelt die Anwendung eigenhändig. Der Benutzer bestimmt seine Essgewohnheiten anhand angebotener Filtermöglichkeiten und kann zudem die Portionenanzahl, als auch den Zubereitungsaufwand anpassen. Dem Benutzer werden daraufhin an die zuvor ermittelten Parameter abgeglichene Rezepte, ergänzt durch auf die Menge errechnete Mengenangaben und Nährwertangaben, bereitgestellt.
 
 
 ## Domänenmodell
