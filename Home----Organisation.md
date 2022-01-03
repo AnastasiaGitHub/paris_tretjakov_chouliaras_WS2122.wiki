@@ -9,7 +9,7 @@
 
 
 
-### Arbeitsmatrix Phase 2
+## Arbeitsmatrix Phase 2
 
 |   |Julia |Anastasia  |Georg   |
 |---|---|---|---|
@@ -25,7 +25,7 @@
 
 
 
-### Arbeitsmatrix Phase 1
+## Arbeitsmatrix Phase 1
 
 |   |Julia |Anastasia  |Georg   |
 |---|---|---|---|
