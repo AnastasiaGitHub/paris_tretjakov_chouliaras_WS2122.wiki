@@ -13,15 +13,15 @@
 
 |   |Julia |Anastasia  |Georg   |
 |---|---|---|---|
-|Reflexion Phase 1| 1/3  | 1/3  | 1/3  |
-|Projektplan erstellen| 1/3  | 1/3  | 1/3  |
-|Anwendungslogik implementieren| 1/3  | 1/3  | 1/3  |
-|Anwendungsfall erstellen| 1/3  | 1/3  | 1/3  |
-|evtl. Domänen und Rest Modell iterieren| 1/3  | 1/3  | 1/3  |
-|Code Kommentieren| 1/3  | 1/3  | 1/3  |
-|Integrierung Webservice Testen| 1/3  | 1/3  | 1/3  |
-|Alle Artefakte begründen| 1/3  | 1/3  | 1/3  |
-|Take aways | 1/3  | 1/3  | 1/3  |
+|Reflexion Phase 1| - | - | - |
+|Projektplan erstellen| - | - | - |
+|Anwendungslogik implementieren| - | - | - |
+|Anwendungsfall erstellen| - | - | - |
+|evtl. Domänen und Rest Modell iterieren| - | - | - |
+|Code Kommentieren| - | - | - |
+|Integrierung Webservice Testen| - | - | - |
+|Alle Artefakte begründen| - | - | - |
+|Take aways | - | - | - |
 
 
 
