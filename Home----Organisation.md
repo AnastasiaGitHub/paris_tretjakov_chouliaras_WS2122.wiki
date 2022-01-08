@@ -21,7 +21,7 @@
 |Code Kommentieren| 1/3 | 1/3 | 1/3 |
 |Integrierung Webservice Testen| 1/3 | 1/3 | 1/3 |
 |Alle Artefakte begründen| - | 1 | - |
-|Take aways | 1/3 | 1/3 | 1/3 |
+|Reflexion Phase 2/ Take aways | 1/3 | 1/3 | 1/3 |
 Zielerreichung checken | 1/3 | 1/3 | 1/3 |
 
 
