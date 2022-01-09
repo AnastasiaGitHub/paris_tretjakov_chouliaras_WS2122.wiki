@@ -58,7 +58,7 @@ Fallback - Es wird eine neue Anfrage gestartet, die Alternativen bereitstellt, s
 Der Code für den PoC ist [hier](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/tree/main/PoC_Code) im Code Ordner zu finden.
 
 ## Anwendungsfall: Rezeptsuche 
-![Use-Case](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Use Case Rezeptsuche.png)
+![Use-Case](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Use%20Case%20Rezeptsuche.png)
 
 Hier noch Begründung und iteration nach Feedback.
 
