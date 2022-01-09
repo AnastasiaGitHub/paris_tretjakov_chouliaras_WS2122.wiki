@@ -16,6 +16,13 @@ Ziel des Projekts ist es, eine Anwendung zu konzipieren, die die Rezeptsuche ang
 ## Schnittstellenmodellierung
 ![Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.jpg)
 
+Unser erstes Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen wir davon nutzen möchten.
+Nach dem Feedback von unserem Betreuer stellte sich heraus, dass wir mit dem Modell die Schnittstelle die wir selbst erstellen dokumentieren sollen und diese dann als Referenz dafür dient wie andere unsere API nutzen können.
+Demnach mussten wir ein ganz neues Schnittstellenmodel aus einem anderen Blickwinkel erarbeiten.
+Da wir mit der Dokumentation und unserer Anwendungslogik im Team alle gut vertraut waren, wurden wir uns schnell einig und erstellten eine zweite Version.
+
+Die erste Version kann dafür bei der Implementierung genutzt werden, da sie die Ressourcen sammelt die wir nutzen möchten.
+
 ## Anwendungslogik
 
 Die Anwendung soll es dem Benutzer ermöglichen mit nur einer Suchanfrage saisonale und regionale Rezepte zu finden, die zu seinen Essgewohnheiten passen. Zunächst bestimmt die Anwendung mithilfe des aktuellen Datums, sowie des Standorts, die Lebensmittel, die in der Region Saison haben. 
