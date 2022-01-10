@@ -1,3 +1,9 @@
+## Review Phase 2: Takeaways
+
+* 
+* 
+* 
+
 ## Review Phase 1:
 
 * Projektidee formulieren 
