@@ -1,18 +1,8 @@
 ## Review Phase 2: Takeaways
 
+* früh lesen welche Artefakte genau gebraucht werden
 * 
 * 
-* 
-
-## Review Phase 1:
-
-* Projektidee formulieren 
-* Begründung Schnittstellenmodell, Anwendungslogik, Domänenmodell
-* Erstellen einer Datenstruktur: Wie verarbeiten wir die Daten die wir bekommen? Was speichern wir?
-* Wie sehen die Objekte aus? User, Rezepte, Saisonale Produkte (evtl. Klassendiagramm)
-* In POC den Api-Kkey nicht in den Code schreiben sondern als Environment Variable
-* Generell mehr Doku
-
 
 
 ## Arbeitsmatrix Phase 2
@@ -30,7 +20,17 @@
 |Reflexion Phase 2/ Take aways | 1/3 | 1/3 | 1/3 |
 Zielerreichung checken | 1/3 | 1/3 | 1/3 |
 
+***
 
+
+## Review Phase 1:
+
+* Projektidee formulieren 
+* Begründung Schnittstellenmodell, Anwendungslogik, Domänenmodell
+* Erstellen einer Datenstruktur: Wie verarbeiten wir die Daten die wir bekommen? Was speichern wir?
+* Wie sehen die Objekte aus? User, Rezepte, Saisonale Produkte (evtl. Klassendiagramm)
+* In POC den Api-Kkey nicht in den Code schreiben sondern als Environment Variable
+* Generell mehr Doku
 
 ## Arbeitsmatrix Phase 1
 
