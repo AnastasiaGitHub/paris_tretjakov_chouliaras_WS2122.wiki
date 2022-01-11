@@ -13,21 +13,22 @@ Ziel des Projekts ist es, eine Anwendung zu konzipieren, die die Rezeptsuche ang
 ## Domänenmodell
 ![Domänenmodell](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/main/Artefakte/DomaenenmodellV1.1.jpg)
 
-Um das Domänenmodell zu erstellen haben wir ein Miro-Board genutzt, das hat uns ermöglicht alle gleichzeitig an dem Modell zu arbeiten. 
-Gestartet haben wir mit einem Brainstorming zu der Domäne "Rezepte", danach haben wir alle Punkte in einer Domäne angeordnet und das Diagramm ergänzt. 
+Um das Domänenmodell zu erstellen haben wurde ein Miro-Board genutzt, das hat uns ermöglicht alle gleichzeitig an dem Modell zu arbeiten. 
+Gestartet wurde mit einem Brainstorming zu der Domäne "Rezepte", danach wurden alle Punkte in einer Domäne angeordnet und das Diagramm ergänzt. 
 Das erste Modell hatten noch zwei Sub-Domänen, eine war "Nahrungsmittel" und eine "Applikation". 
-Nach Betreuer Feedback haben wir die Domäne "Applikation" und alle darunter liegenden Punkte in der nächsten Version gestrichen. Diese Punkte sind nicht Teil der Domäne gewesen, sondern schon erste Lösungsgedanken die wir zu der Umsetzung hatten, deswegen gehören sie nicht in dass Modell.
-Zusätzlich haben wir bei der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert, sonst wurden nur kleinere Änderungen gemacht.
+Nach Betreuer Feedback ist die Domäne "Applikation" und alle darunter liegenden Punkte in der nächsten Version gestrichen worden. Diese Punkte sind nicht Teil der Domäne gewesen, sondern schon erste Lösungsgedanken , deswegen gehörten sie nicht in das Modell.
+Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert, sonst wurden nur kleinere Änderungen gemacht.
 
 ## Schnittstellenmodellierung
 ![Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.jpg)
 
-Unser erstes Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen wir davon nutzen möchten.
-Nach dem Feedback von unserem Betreuer stellte sich heraus, dass wir mit dem Modell die Schnittstelle die wir selbst erstellen dokumentieren sollen und diese dann als Referenz dafür dient wie andere unsere API nutzen können.
-Demnach mussten wir ein ganz neues Schnittstellenmodel aus einem anderen Blickwinkel erarbeiten.
-Da wir mit der Dokumentation und unserer Anwendungslogik im Team alle gut vertraut waren, wurden wir uns schnell einig und erstellten eine zweite Version.
+Das erste Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen davon genutzt werden sollen.
+Nach dem Feedback durch den Betreuer stellte sich heraus, dass das Modell die Schnittstelle die wir selbst erstellen dokumentieren sollte und dann als Referenz dafür dienen soll wie andere unsere API nutzen können.
+Demnach musste ein ganz neues Schnittstellenmodel aus einem anderen Blickwinkel erarbeitet werden.
+Die zweite Version wurde gemeinsam im Team Anhand der Anwendungslogik und den Überlegungen der Projektidee erarbeitet.
+Bei den Request- und Response Typen, wurde sich für JSON entschieden, zum einen weil dieses Format als Antwort von der Spoonacular API zurückkommt und zum anderen, da dieses Format sehr flexibel ist. Lediglich die Informationen die der User evtl. graphisch haben möchte, wie Rezepte oder die aktuellen saisonalen Lebensmittel, werden auch als PDF zurückgegeben. 
 
-Die erste Version kann dafür bei der Implementierung genutzt werden, da sie die Ressourcen sammelt die wir nutzen möchten.
+Die erste Version des Schnittstellenmodells kann dafür bei der Implementierung genutzt werden, da sie die Ressourcen sammelt die wir nutzen möchten.
 
 ## Anwendungslogik
 
@@ -60,7 +61,8 @@ Der Code für den PoC ist [hier](https://github.com/AnastasiaGitHub/paris_tretja
 ## Anwendungsfall: Rezeptsuche 
 ![Use-Case](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Use%20Case%20Rezeptsuche.png)
 
-Hier noch Begründung und iteration nach Feedback.
+Im Anwendungsfall Rezeptsuche kann entweder direkt ein Rezept gesucht werden, ohne Userkonto oder Ernährungsgewohnheiten.
+Oder aber ein User registriert sich, meldet sich anschließend an und hinterlegt in seinem Profil Ernährungsgewohnheiten. Wenn der User danach eine Rezeptsuche startet, werden die Essgewohnheiten aus seinem Profil automatisch als Filter hinterlegt.
 
 ## JSON Schema User
 
