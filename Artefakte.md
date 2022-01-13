@@ -15,7 +15,7 @@ Ziel des Projekts ist es, eine Anwendung zu konzipieren, die die Rezeptsuche ang
 
 Für die Erstellung der Domänenmodells wurde ein Miro-Board genutzt, das die gleichzeitige Bearbeitung an dem Modell ermöglicht hat. 
 Gestartet wurde mit einem Brainstorming zu der Domäne "Rezepte", worauf folgend alle Punkte in einer Domäne angeordnet und das Diagramm ergänzt wurden. 
-Das erste Modell besaß bislang zwei Sub-Domänen. Zum einen "Nahrungsmittel" und "Applikation". 
+Das erste Modell besaß bislang zwei Sub-Domänen. Zum einen "Nahrungsmittel", sowie "Applikation". 
 Nach Betreuer-Feedback ist die Domäne "Applikation" und alle darunter liegenden Punkte in der nächsten Version gestrichen worden. Diese Punkte sind nicht Teil der Domäne gewesen, sondern schon erste Lösungsgedanken, weswegen diese nicht im Modell einzuordnen waren.
 Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert. Anderweitig wurden nur kleinere Änderungen angewandt.
 
