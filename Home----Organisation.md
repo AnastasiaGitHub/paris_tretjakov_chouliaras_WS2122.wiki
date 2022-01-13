@@ -1,8 +1,8 @@
 ## Review Phase 2: Takeaways
 
-* früh lesen welche Artefakte genau gebraucht werden
-* 
-* 
+* Frühe Identifikation welche Artefakte genau gebraucht werden
+* Einheitliches Handling der Branches auf GitHub
+* Insgesamt gute Zusammenarbeit, ohne größere Verzögerungen 
 
 
 ## Arbeitsmatrix Phase 2
@@ -27,10 +27,10 @@ Zielerreichung checken | 1/3 | 1/3 | 1/3 |
 
 * Projektidee formulieren 
 * Begründung Schnittstellenmodell, Anwendungslogik, Domänenmodell
-* Erstellen einer Datenstruktur: Wie verarbeiten wir die Daten die wir bekommen? Was speichern wir?
-* Wie sehen die Objekte aus? User, Rezepte, Saisonale Produkte (evtl. Klassendiagramm)
-* In POC den Api-Kkey nicht in den Code schreiben sondern als Environment Variable
-* Generell mehr Doku
+* Erstellen einer Datenstruktur: Wie verarbeiten wir die Daten, die wir bekommen? Was speichern wir?
+* Wie sehen die Objekte aus? User, Rezepte, saisonale Produkte (evtl. Klassendiagramm)
+* Im POC den API-Key nicht in den Code schreiben, sondern als Environment Variable
+* Generell mehr dokumentieren
 
 ## Arbeitsmatrix Phase 1
 
