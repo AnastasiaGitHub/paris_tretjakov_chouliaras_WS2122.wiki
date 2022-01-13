@@ -13,17 +13,17 @@ Ziel des Projekts ist es, eine Anwendung zu konzipieren, die die Rezeptsuche ang
 ## Domänenmodell
 ![Domänenmodell](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/main/Artefakte/DomaenenmodellV1.1.jpg)
 
-Um das Domänenmodell zu erstellen haben wurde ein Miro-Board genutzt, das hat uns ermöglicht alle gleichzeitig an dem Modell zu arbeiten. 
-Gestartet wurde mit einem Brainstorming zu der Domäne "Rezepte", danach wurden alle Punkte in einer Domäne angeordnet und das Diagramm ergänzt. 
-Das erste Modell hatten noch zwei Sub-Domänen, eine war "Nahrungsmittel" und eine "Applikation". 
-Nach Betreuer Feedback ist die Domäne "Applikation" und alle darunter liegenden Punkte in der nächsten Version gestrichen worden. Diese Punkte sind nicht Teil der Domäne gewesen, sondern schon erste Lösungsgedanken , deswegen gehörten sie nicht in das Modell.
-Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert, sonst wurden nur kleinere Änderungen gemacht.
+Für die Erstellung der Domänenmodells wurde ein Miro-Board genutzt, das die gleichzeitige Bearbeitung an dem Modell ermöglicht hat. 
+Gestartet wurde mit einem Brainstorming zu der Domäne "Rezepte", worauf folgend alle Punkte in einer Domäne angeordnet und das Diagramm ergänzt wurden. 
+Das erste Modell besaß bislang zwei Sub-Domänen. Zum einen "Nahrungsmittel" und "Applikation". 
+Nach Betreuer-Feedback ist die Domäne "Applikation" und alle darunter liegenden Punkte in der nächsten Version gestrichen worden. Diese Punkte sind nicht Teil der Domäne gewesen, sondern schon erste Lösungsgedanken, weswegen diese nicht im Modell einzuordnen waren.
+Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert. Anderweitig wurden nur kleinere Änderungen angewandt.
 
 ## Schnittstellenmodellierung
 ![Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.jpg)
 
-Das erste Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen davon genutzt werden sollen.
-Nach dem Feedback durch den Betreuer stellte sich heraus, dass das Modell die Schnittstelle die wir selbst erstellen dokumentieren sollte und dann als Referenz dafür dienen soll wie andere unsere API nutzen können.
+Das erste Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen davon genutzt werden sollten.
+Nach dem Feedback durch den Betreuer stellte sich heraus, dass das Modell die Schnittstelle, die wir selbst erstellen, dokumentieren sollte und darauf als Referenz dafür dienen soll, wie andere unsere API nutzen können.
 Demnach musste ein ganz neues Schnittstellenmodel aus einem anderen Blickwinkel erarbeitet werden.
 Die zweite Version wurde gemeinsam im Team Anhand der Anwendungslogik und den Überlegungen der Projektidee erarbeitet.
 Bei den Request- und Response Typen, wurde sich für JSON entschieden, zum einen weil dieses Format als Antwort von der Spoonacular API zurückkommt und zum anderen, da dieses Format sehr flexibel ist. Lediglich die Informationen die der User evtl. graphisch haben möchte, wie Rezepte oder die aktuellen saisonalen Lebensmittel, werden auch als PDF zurückgegeben. 
