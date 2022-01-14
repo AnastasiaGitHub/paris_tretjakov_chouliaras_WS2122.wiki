@@ -42,7 +42,11 @@ Die Mengenangaben der jeweiligen Zutaten werden anhand der angegebenen Personena
 ## Klassenübersicht
 ![Klassenübersicht](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Klassen%C3%BCbersicht_V1.1.jpg)
 
-
+Nach der Anwendungslogik wurde auch eine Übersicht der verschiedenen Objekte die wir implementieren wollen erarbeitet.
+Die "Klassen" User, Season, Recepie und Ingredients mit den dazugehörigen Attributen. 
+Von der Spoonacluar Schnittstelle werden sehr viele Daten zu Rezepten geliefert, hier wurde die Klasse Recepie auf die für uns benötigten Attribute reduziert. 
+Bei User und Season wurden die Attribute und Methoden mithilfe der Anwendungslogik und Projektidee bestimmt
+Die Klasse Ingredients wurde in der ersten Version mit einer ID und den dazugehörigen Nährwerten versehen. Allerdings ist diese Klasse im späteren Verlauf wieder entfernt, da die Nährwertangaben bei den Rezepten angegeben werden.
 
 ## Begründung des ausgesuchten (externen) Services
 Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährungswerte abzurufen. Eine andere kostenlose Variante war die Recipe Puppy API, welche jedoch auf Grund von schlechter Dokumentation verworfen wurde. Die anderen Alternativen wie Edamam API und Recipal API beschränken sich nur auf die Rezeptsuche anhand von Zutaten und sind noch mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
