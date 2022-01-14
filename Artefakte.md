@@ -40,7 +40,7 @@ Bei Rezepten ohne Nährwertangaben werden diese anhand der Nährwerte der einzel
 Die Mengenangaben der jeweiligen Zutaten werden anhand der angegebenen Personenanzahl des Users angepasst. Die gefundenen Rezepte werden mit den vorhandenen Details und berechneten Eigenschaften dem User ausgegeben.
 
 ## Klassenübersicht
-![Klassenübersicht](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/85b97b5ddfbc10ec0b9f170883d68c2985810dc8/Artefakte/Klassen%C3%BCbersicht_V1.1.pdf)
+![Klassenübersicht](Artefakte/Klassenübersicht_V1.1.pdf)
 
 ## Begründung des ausgesuchten (externen) Services
 Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährungswerte abzurufen. Eine andere kostenlose Variante war die Recipe Puppy API, welche jedoch auf Grund von schlechter Dokumentation verworfen wurde. Die anderen Alternativen wie Edamam API und Recipal API beschränken sich nur auf die Rezeptsuche anhand von Zutaten und sind noch mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
