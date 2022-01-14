@@ -20,13 +20,15 @@ Nach Betreuer-Feedback ist die Domäne "Applikation" und alle darunter liegenden
 Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert. Anderweitig wurden nur kleinere Änderungen angewandt.
 
 ## Schnittstellenmodellierung
-![Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.jpg)
+![Schnittstellenmodellierung](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/raw/main/Artefakte/Schnittstellenmodell%20V2.1.jpg)
 
 Das erste Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen davon genutzt werden sollten.
 Nach dem Feedback durch den Betreuer stellte sich heraus, dass das Modell die Schnittstelle, die wir selbst erstellen, dokumentieren sollte und darauf als Referenz dafür dienen soll, wie andere unsere API nutzen können.
 Demnach musste ein ganz neues Schnittstellenmodel aus einem anderen Blickwinkel erarbeitet werden.
 Die zweite Version wurde gemeinsam im Team Anhand der Anwendungslogik und den Überlegungen der Projektidee erarbeitet.
 Bei den Request- und Response Typen, wurde sich für JSON entschieden, zum einen weil dieses Format als Antwort von der Spoonacular API zurückkommt und zum anderen, da dieses Format sehr flexibel ist. Lediglich die Informationen die der User evtl. graphisch haben möchte, wie Rezepte oder die aktuellen saisonalen Lebensmittel, werden auch als PDF zurückgegeben. 
+
+Zum Schluss, nach der Implementierung der Anwendungslogik auf einem anderen Server, wurden die Ressourcen noch ein mal angepasst. 
 
 Die erste Version des Schnittstellenmodells kann dafür bei der Implementierung genutzt werden, da sie die Ressourcen sammelt die wir nutzen möchten.
 
