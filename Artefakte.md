@@ -40,7 +40,9 @@ Bei Rezepten ohne Nährwertangaben werden diese anhand der Nährwerte der einzel
 Die Mengenangaben der jeweiligen Zutaten werden anhand der angegebenen Personenanzahl des Users angepasst. Die gefundenen Rezepte werden mit den vorhandenen Details und berechneten Eigenschaften dem User ausgegeben.
 
 ## Klassenübersicht
-![Klassenübersicht](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Klassen%C3%BCbersicht_V1.1.pdf)
+![Klassenübersicht](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Klassen%C3%BCbersicht_V1.1.jpg)
+
+
 
 ## Begründung des ausgesuchten (externen) Services
 Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährungswerte abzurufen. Eine andere kostenlose Variante war die Recipe Puppy API, welche jedoch auf Grund von schlechter Dokumentation verworfen wurde. Die anderen Alternativen wie Edamam API und Recipal API beschränken sich nur auf die Rezeptsuche anhand von Zutaten und sind noch mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
@@ -64,8 +66,9 @@ Der Code für den PoC ist [hier](https://github.com/AnastasiaGitHub/paris_tretja
 ## Anwendungsfall: Rezeptsuche 
 ![Use-Case](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Use%20Case%20Rezeptsuche.png)
 
-Im Anwendungsfall Rezeptsuche kann entweder direkt ein Rezept gesucht werden, ohne Userkonto oder Ernährungsgewohnheiten.
-Oder aber ein User registriert sich, meldet sich anschließend an und hinterlegt in seinem Profil Ernährungsgewohnheiten. Wenn der User danach eine Rezeptsuche startet, werden die Essgewohnheiten aus seinem Profil automatisch als Filter hinterlegt.
+Wenn ein User ein Rezept mit Hilfe der erstellten Api suchen möchte, hat er zwei Möglichkeiten, entweder er legt einen User an oder er macht dies ohne. 
+Mit einem User werden die Essgewohnheiten aus dem Userprofil als Such-Parameter mitgegeben, zusätzlich können noch der aktuelle Monat, Zubereitungsdauer und die Portionenanzahl als Query mitgegeben werden.
+Ohne User können die Essgewohnheiten einzeln als Parameter mitgegeben und ggf. mit den anderen zur Suche genutt werden.
 
 ## JSON Schema User
 
