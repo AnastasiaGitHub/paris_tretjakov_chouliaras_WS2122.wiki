@@ -20,7 +20,7 @@ Nach Betreuer-Feedback ist die Domäne "Applikation" und alle darunter liegenden
 Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert. Anderweitig wurden nur kleinere Änderungen angewandt.
 
 ## Schnittstellenmodellierung
-![Schnittstellen](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Rest%20-20Schnittstellenmodell%20V2.1.pdf)
+![Schnittstellen](https://raw.githubusercontent.comAnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Rest%20-20Schnittstellenmodell%20V2.1.pdf)
 
 Das erste Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen davon genutzt werden sollten.
 Nach dem Feedback durch den Betreuer stellte sich heraus, dass das Modell die Schnittstelle, die wir selbst erstellen, dokumentieren sollte und darauf als Referenz dafür dienen soll, wie andere unsere API nutzen können.
@@ -39,7 +39,8 @@ Anschließend werden Rezepte über eine Schnittstelle herausgesucht, die sowohl 
 Bei Rezepten ohne Nährwertangaben werden diese anhand der Nährwerte der einzelnen Zutaten ermittelt und vervollständigt.
 Die Mengenangaben der jeweiligen Zutaten werden anhand der angegebenen Personenanzahl des Users angepasst. Die gefundenen Rezepte werden mit den vorhandenen Details und berechneten Eigenschaften dem User ausgegeben.
 
-
+## Klassenübersicht
+![Klassenübersicht](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/85b97b5ddfbc10ec0b9f170883d68c2985810dc8/Artefakte/Klassen%C3%BCbersicht_V1.1.pdf)
 
 ## Begründung des ausgesuchten (externen) Services
 Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährungswerte abzurufen. Eine andere kostenlose Variante war die Recipe Puppy API, welche jedoch auf Grund von schlechter Dokumentation verworfen wurde. Die anderen Alternativen wie Edamam API und Recipal API beschränken sich nur auf die Rezeptsuche anhand von Zutaten und sind noch mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
