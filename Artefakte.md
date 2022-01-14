@@ -20,7 +20,7 @@ Nach Betreuer-Feedback ist die Domäne "Applikation" und alle darunter liegenden
 Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert. Anderweitig wurden nur kleinere Änderungen angewandt.
 
 ## Schnittstellenmodellierung
-![Schnittstellen](https://raw.githubusercontent.comAnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Rest%20-20Schnittstellenmodell%20V2.1.pdf)
+![Schnittstellen](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Rest%20-%20Schnittstellenmodell%20V2.1.png)
 
 Das erste Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen davon genutzt werden sollten.
 Nach dem Feedback durch den Betreuer stellte sich heraus, dass das Modell die Schnittstelle, die wir selbst erstellen, dokumentieren sollte und darauf als Referenz dafür dienen soll, wie andere unsere API nutzen können.
