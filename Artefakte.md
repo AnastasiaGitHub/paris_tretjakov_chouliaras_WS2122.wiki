@@ -117,7 +117,7 @@ Ohne User können die Essgewohnheiten einzeln als Parameter mitgegeben und ggf. 
                 "Mustermann"
             ]
         },
-        "diets": {
+        "essgew": {
             "$id": "#/properties/diets",
             "type": "array",
             "title": "The diets schema",
@@ -127,7 +127,7 @@ Ohne User können die Essgewohnheiten einzeln als Parameter mitgegeben und ggf. 
                 "vegan","gluten free"
             ]
         },
-        "country": {
+        "land": {
             "$id": "#/properties/diets",
             "type": "String",
             "title": "Country of User",
