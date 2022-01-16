@@ -18,7 +18,7 @@ Die Planung hat sich in zwei Phasen, der ersten und der zweiten Abgabe aufgeteil
 JSON Schema | 1/3  | 1/3  | 1/3  | 
 |Proof of Concept | -  | - | 1  | 
 
-## Review Phase 1:
+## Review Phase 1
 
 * Projektidee formulieren 
 * Begründung Schnittstellenmodell, Anwendungslogik, Domänenmodell
@@ -43,7 +43,7 @@ JSON Schema | 1/3  | 1/3  | 1/3  |
 |Reflexion Phase 2/ Take aways | 1/3 | 1/3 | 1/3 |
 Zielerreichung checken | 1/3 | 1/3 | 1/3 |
 
-## Review Phase 2: Takeaways
+## Review Phase 2
 
 * Frühe Identifikation welche Artefakte genau gebraucht werden
 * Einheitliches Handling der Branches auf GitHub
