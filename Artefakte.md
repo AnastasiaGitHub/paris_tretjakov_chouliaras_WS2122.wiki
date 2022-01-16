@@ -13,43 +13,42 @@ Ziel des Projekts ist es, eine Anwendung zu konzipieren, die die Rezeptsuche ang
 ## Domänenmodell
 ![Domänenmodell](https://raw.githubusercontent.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/main/Artefakte/DomaenenmodellV1.1.jpg)
 
-Für die Erstellung der Domänenmodells wurde ein Miro-Board genutzt, das die gleichzeitige Bearbeitung an dem Modell ermöglicht hat. 
-Gestartet wurde mit einem Brainstorming zu der Domäne "Rezepte", worauf folgend alle Punkte in einer Domäne angeordnet und das Diagramm ergänzt wurden. 
-Das erste Modell besaß bislang zwei Sub-Domänen. Zum einen "Nahrungsmittel", sowie "Applikation". 
-Nach Betreuer-Feedback ist die Domäne "Applikation" und alle darunter liegenden Punkte in der nächsten Version gestrichen worden. Diese Punkte sind nicht Teil der Domäne gewesen, sondern schon erste Lösungsgedanken, weswegen diese nicht im Modell einzuordnen waren.
+Zur Erstellung des Domänenmodells wurde ein Miro-Board genutzt, das die gleichzeitige Bearbeitung an dem Modell ermöglicht hat. 
+Gestartet wurde mit einem Brainstorming zu der Domäne „Rezepte“, worauf folgend alle Punkte in einer Domäne angeordnet und das Diagramm ergänzt wurden. 
+Das erste Modell besaß bislang zwei Sub-Domänen. Zum einen „Nahrungsmittel“, sowie „Applikation“. 
+Nach Betreuer-Feedback ist die Domäne „Applikation“ und alle darunter liegenden Punkte in der nächsten Version gestrichen worden. Diese Punkte sind nicht Teil der Domäne gewesen, sondern schon erste Lösungsgedanken, weswegen diese nicht im Modell einzuordnen waren.
 Zusätzlich wurden zur besseren Übersicht in der Version 1.1 die Beziehungen in der Domäne alle benannt und alles neu arrangiert. Anderweitig wurden nur kleinere Änderungen angewandt.
 
 ## Schnittstellenmodellierung
 ![Schnittstellen](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Rest%20-%20Schnittstellenmodell%20V2.1.png)
 
-Das erste Schnittstellenmodell beschrieb die Schnittstelle zu der Spoonacular-API und welche Ressourcen davon genutzt werden sollten.
-Nach dem Feedback durch den Betreuer stellte sich heraus, dass das Modell die Schnittstelle, die wir selbst erstellen, dokumentieren sollte und darauf als Referenz dafür dienen soll, wie andere unsere API nutzen können.
-Demnach musste ein ganz neues Schnittstellenmodel aus einem anderen Blickwinkel erarbeitet werden.
-Die zweite Version wurde gemeinsam im Team Anhand der Anwendungslogik und den Überlegungen der Projektidee erarbeitet.
-Bei den Request- und Response Typen, wurde sich für JSON entschieden, zum einen weil dieses Format als Antwort von der Spoonacular API zurückkommt und zum anderen, da dieses Format sehr flexibel ist. Lediglich die Informationen die der User evtl. graphisch haben möchte, wie Rezepte oder die aktuellen saisonalen Lebensmittel, werden auch als PDF zurückgegeben. 
+Die erste Version des Schnittstellenmodells beschrieb die Schnittstelle zu der Spoonacular API und welche Ressourcen dieser genutzt werden sollten.
+Folgend auf Betreuer-Feedback, dass das Modell die Schnittstelle, die eigens erstellt werden und als Referenz dokumentieren sollte, wie andere Nutzer die API verwenden können, wurde eine weitere Version des Schnittstellenmodells aus diesem Blickwinkel erarbeitet.
+Die zweite Version wurde gemeinsam im Team anhand der Anwendungslogik und den Überlegungen der Projektidee erarbeitet.
+Für den Request- und Responsetypen, wurde JSON gewählt. Zum einen, da dieses Format als Antwort der Spoonacular API zurückkommt und zum anderen, da dieses Format sehr flexibel ist. Lediglich die Informationen, die der User evtl. grafisch zur Verfügung gestellt bekommen möchte, wie Rezepte oder die aktuellen saisonalen Lebensmittel, werden auch als PDF zurückgegeben. 
 
-Zum Schluss, nach der Implementierung der Anwendungslogik auf einem anderen Server, wurden die Ressourcen noch ein mal angepasst. 
+Abschließend, folgend der Implementierung der Anwendungslogik auf einem anderen Server, wurden die Ressourcen nochmals angepasst. 
 
-Die erste Version des Schnittstellenmodells kann dafür bei der Implementierung genutzt werden, da sie die Ressourcen sammelt die wir nutzen möchten.
+Die erste Version des Schnittstellenmodells kann dagegen bei der Implementierung genutzt werden, da sie die Ressourcen sammelt, die genutzt werden können.
 
 ## Anwendungslogik
 
-Die Anwendung soll es dem Benutzer ermöglichen mit nur einer Suchanfrage saisonale und regionale Rezepte zu finden, die zu seinen Essgewohnheiten passen. Zunächst bestimmt die Anwendung mithilfe des aktuellen Datums, sowie des Standorts, die Lebensmittel, die in der Region Saison haben. 
-Anschließend werden Rezepte über eine Schnittstelle herausgesucht, die sowohl der aktuellen Saison entsprechen, als auch den Essgewohnheiten die der Nutzer abgegeben hat. 
+Die Anwendung soll es dem Benutzer ermöglichen, mit nur einer Suchanfrage saisonale und regionale Rezepte, angepasst an individuelle Essgewohnheiten ausfindig zu machen. Zunächst bestimmt die Anwendung mithilfe des aktuellen Datums, sowie des Standorts, die Lebensmittel, die in der Region Saison haben. 
+Anschließend werden Rezepte über eine Schnittstelle selektiert, die sowohl der aktuellen Saison entsprechen, als auch den Essgewohnheiten, die der Nutzer angegeben hat. 
 Bei Rezepten ohne Nährwertangaben werden diese anhand der Nährwerte der einzelnen Zutaten ermittelt und vervollständigt.
 Die Mengenangaben der jeweiligen Zutaten werden anhand der angegebenen Personenanzahl des Users angepasst. Die gefundenen Rezepte werden mit den vorhandenen Details und berechneten Eigenschaften dem User ausgegeben.
 
 ## Klassenübersicht
 ![Klassenübersicht](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Klassen%C3%BCbersicht_V1.1.jpg)
 
-Nach der Anwendungslogik wurde auch eine Übersicht der verschiedenen Objekte die wir implementieren wollen erarbeitet.
-Die "Klassen" User, Season, Recepie und Ingredients mit den dazugehörigen Attributen. 
-Von der Spoonacluar Schnittstelle werden sehr viele Daten zu Rezepten geliefert, hier wurde die Klasse Recepie auf die für uns benötigten Attribute reduziert. 
-Bei User und Season wurden die Attribute und Methoden mithilfe der Anwendungslogik und Projektidee bestimmt
-Die Klasse Ingredients wurde in der ersten Version mit einer ID und den dazugehörigen Nährwerten versehen. Allerdings ist diese Klasse im späteren Verlauf wieder entfernt, da die Nährwertangaben bei den Rezepten angegeben werden.
+Nach der Anwendungslogik wurde ebenfalls eine Übersicht der verschiedenen Objekte, die implementiert werden sollen, erarbeitet.
+Die „Klassen“ User, Season, Recipe und Ingredients mit den dazugehörigen Attributen. 
+Über die Spoonacular Schnittstelle werden eine Vielzahl von Daten den Rezepten geliefert. Hier wurde die Klasse Recipe auf die benötigten Attribute reduziert. 
+Für die Klassen User und Season wurden die Attribute und Methoden mithilfe der Anwendungslogik und Projektidee bestimmt.
+Die Klasse Ingredients wurde in der ersten Version mit einer ID und den dazugehörigen Nährwerten versehen. Allerdings wurde diese Klasse im späteren Verlauf wieder entfernt, da die Nährwertangaben bei den Rezepten angegeben werden.
 
 ## Begründung des ausgesuchten (externen) Services
-Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährungswerte abzurufen. Eine andere kostenlose Variante war die Recipe Puppy API, welche jedoch auf Grund von schlechter Dokumentation verworfen wurde. Die anderen Alternativen wie Edamam API und Recipal API beschränken sich nur auf die Rezeptsuche anhand von Zutaten und sind noch mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
+Als externer Service wird die Spoonacular API genutzt. Zum einen aus dem Grund, da diese eine kostenlose Version beinhaltet, welche zwar nur eine begrenzte Anzahl an Anfragen zulässt, diese aber im Kontext unseres Projektes ausreicht. Zum anderen, da die Möglichkeit besteht, sowohl Rezepte als auch Nährwerte abzurufen. Eine weitere kostenlose Variante ist die Recipe Puppy API, welche jedoch aufgrund von schlechter Dokumentation verworfen wurde. Andere Alternativen wie Edamam API und Recipal API beschränken sich nur auf die Rezeptsuche anhand von Zutaten und sind zusätzlich mit einer Paywall versehen, welche den Gebrauch dieser APIs als ungünstig erscheinen ließ.
 
 ## Proof of Concept (PoC)
 
