@@ -140,13 +140,13 @@ Ohne User können die Essgewohnheiten einzeln als Parameter mitgegeben und ggf. 
 
 
 ## Links
-Board:
+Miro Board:
 https://miro.com/app/board/o9J_lrKJvKg=/
 
-Google Sheet Excel:
+Google Tabellen Sheet:
 https://docs.google.com/spreadsheets/d/15kDKWJaISCf4Ylz5Hb-dIrzW8ivHuUVc77v_wGD-8QY/edit#gid=0
 
-Google Sheet Word:
+Google Docs Sheet:
 https://docs.google.com/document/d/1d31iH9jAxlwYKMyNAmj7n5rEl2wBPDrHetulbZnp-pA/edit?usp=sharing
 
 Quellen:
@@ -155,5 +155,5 @@ https://www.regional-saisonal.de/saisonale-rezepte/oktober
 API Doku:
 https://spoonacular.com/food-api/docs , http://userinfo.io/
 
-API Überblick
+API Überblick:
 https://www.programmableweb.com/api/food-rest-api-v10
