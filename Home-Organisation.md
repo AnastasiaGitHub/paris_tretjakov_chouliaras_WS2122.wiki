@@ -1,7 +1,7 @@
 ## Projektplan
 ![Projektplan](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Projektplan.png)
 
-Zu Beginn des Projekts wurde anhand des Veranstaltungsplans und der Bewertungskriterien ein Projektplan erstellt, der fortlaufend regelmäßig iteriert wurde. Durch die Vorlesungsinhalte, regelmäßiges Betreuer-Feedback innerhalb der Open Spaces sowie der Bewertungskriterien wurden die verlangten Artefakte herausgefiltert und die Bearbeitung dieser zeitlich festgesetzt. 
+Zu Beginn des Projekts wurde anhand des Veranstaltungsplans und der Bewertungskriterien ein Projektplan, sowie eine Arbeitsmatrix erstellt, der fortlaufend regelmäßig iteriert wurden. Durch die Vorlesungsinhalte, regelmäßiges Betreuer-Feedback innerhalb der Open Spaces sowie der Bewertungskriterien wurden die verlangten Artefakte herausgefiltert und die Bearbeitung dieser zeitlich festgesetzt. 
 
 Die Planung hat sich in zwei Phasen, der ersten und der zweiten Abgabe aufgeteilt. Zunächst wurden die Artefakte der ersten Abgabe bearbeitet. Nach Feedback dieser Abgabe wurde die erste Phase reflektiert und Erkenntnisse aus dieser gezogen. Nach Aufbesserung der Arbeitsergebnisse wurden die restlichen Projektaufgaben, wieder gestützt auf Feedback des Betreuers bearbeitet. Auch diese Phase wurde abschließend reflektiert und die Erkenntnisse festgehalten.
 
