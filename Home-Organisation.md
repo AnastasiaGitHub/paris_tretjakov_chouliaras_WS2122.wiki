@@ -1,3 +1,7 @@
+## Projektplan
+![Projektplan](https://github.com/AnastasiaGitHub/paris_tretjakov_chouliaras_WS2122/blob/main/Artefakte/Projektplan.png)
+
+
 ## Review Phase 2: Takeaways
 
 * Frühe Identifikation welche Artefakte genau gebraucht werden
